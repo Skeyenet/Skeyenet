@@ -1,3 +1,5 @@
+<img src="assets/banner.jpg" width="100%" alt="Sunset over a mountain lake. Glowing circuit lines climb a mountain and meet at the summit, where one hiker stands in front of the sun. A bright yellow line runs from a green and white 1970s pickup by the lake up to the hiker.">
+
 # Kris Boros
 
 **Product and technology leader | Supply chain and AI**
