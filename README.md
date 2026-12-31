@@ -4,7 +4,7 @@
 
 **Product and technology leader | Supply chain and AI**
 
-I'm a product and technology leader who still likes to build. At Amazon, I ran multiple lines of business, and launched and scaled products globally. At Walmart, I led supply chain product and delivered four AI planning tools. Across my career, I've co-founded a startup and led teams from a handful of people to well over 100.
+I'm a product and technology leader who still likes to build. At Amazon, I ran multiple lines of business, and launched and scaled products globally. At Walmart, I led supply chain product and large-scale enterprise capabilities to modernize its supply chain infrastructure, including four AI planning tools. Across my career, I've co-founded a startup and led teams from a handful of people to well over 100.
 
 These days I build products, systems and AI agents, the orchestration that makes them work as one, and the guardrails that keep them honest. My passion is end-to-end connectivity in everything we build.
 
